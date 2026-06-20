@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Campus Navigator</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .search-bar {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            width: 300px;
+            padding: 12px;
+            border-radius: 25px;
+            border: 1px solid #ccc;
+            font-size: 16px;
+        }
+
+        .map {
+            width: 100vw;
+            height: 100vh;
+            background: #d9eaf7;
+            background-image:
+                linear-gradient(#c5d9e8 1px, transparent 1px),
+                linear-gradient(90deg, #c5d9e8 1px, transparent 1px);
+            background-size: 50px 50px;
+        }
+
+        .pin {
+            position: absolute;
+            font-size: 40px;
+        }
+
+        .pin1 {
+            top: 250px;
+            left: 300px;
+        }
+
+        .pin2 {
+            top: 400px;
+            left: 700px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <input class="search-bar" type="text" placeholder="Search places...">
+
+    <div class="map"></div>
+
+    <div class="pin pin1">📍</div>
+    <div class="pin pin2">📍</div>
+
+</body>
+</html>
